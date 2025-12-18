@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Olona Xhakana | IT Specialist & Data Architect</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-dark: #0a0e14;
+            --card-bg: #161b22;
+            --electric-blue: #58a6ff;
+            --accent-blue: #1f6feb;
+            --text-white: #f0f6fc;
+            --text-muted: #8b949e;
+            --border: #30363d;
+            --success: #238636;
+        }
+
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-dark);
+            color: var(--text-white);
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        /* Nav & Ticker */
+        nav {
+            position: sticky; top: 0;
+            background: rgba(10, 14, 20, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 15px 20px;
+            display: flex; justify-content: center; gap: 30px;
+            z-index: 1000; border-bottom: 1px solid var(--border);
+        }
+
+        nav a {
+            text-decoration: none; color: var(--text-white);
+            font-weight: 600; font-size: 0.85rem; transition: 0.3s;
+        }
+        nav a:hover { color: var(--electric-blue); }
+
+        .ticker {
+            background: rgb(12, 12, 24);
+            color: white;
+            white-space: nowrap;
+            overflow: hidden;
+            font-size: 0.75rem;
+            font-weight: 800;
+            padding: 5px 0;
+        }
+
+        .ticker-content {
+            display: inline-block;
+            animation: ticker 25s linear infinite;
+            color : rgb(255, 254, 254);
+        }
+
+        @keyframes ticker {
+            0% { transform: translateX(100%); }
+            100% { transform: translateX(-100%); }
+        }
+
+        .container { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
+
+        /* Hero */
+        header { text-align: center; padding: 80px 0 40px; }
+        .hero-img {
+            width: 160px; height: 160px; border-radius: 50%;
+            border: 3px solid var(--electric-blue); object-fit: cover; margin-bottom: 20px;
+        }
+        h1 { font-family: 'Space Grotesk', sans-serif; font-size: 3.5rem; margin: 0; letter-spacing: -1px; }
+
+        .btn {
+            padding: 12px 25px; border-radius: 8px; text-decoration: none;
+            font-weight: 700; transition: 0.3s; display: inline-block; margin: 5px;
+        }
+        .btn-primary { background: var(--accent-blue); color: white; }
+        .btn-outline { border: 1px solid var(--border); color: var(--text-white); }
+
+        /* Showcase Section */
+        .showcase-section {
+            background: var(--card-bg); border-radius: 30px;
+            display: flex; align-items: center; gap: 40px;
+            padding: 50px; margin: 40px 0; border: 1px solid var(--border);
+        }
+        .showcase-img {
+            width: 40%; border-radius: 20px; filter: contrast(1.1);
+        }
+
+        /* Projects Grid */
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin: 30px 0 60px;
+        }
+        .project-card {
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 20px;
+            border: 1px solid var(--border);
+            transition: transform 0.3s ease;
+        }
+        .project-card:hover { transform: translateY(-5px); border-color: var(--electric-blue); }
+        .live-badge {
+            background: var(--success);
+            color: white;
+            font-size: 0.6rem;
+            padding: 2px 8px;
+            border-radius: 10px;
+            float: right;
+        }
+
+        /* Timeline Styles */
+        .experience-card {
+            background: var(--card-bg); padding: 30px; border-radius: 16px;
+            border: 1px solid var(--border); margin-bottom: 20px;
+        }
+
+        .tag {
+            font-size: 0.7rem; background: rgba(88, 166, 255, 0.1);
+            color: var(--electric-blue); padding: 4px 10px; border-radius: 20px;
+            font-weight: 700; margin-right: 5px;
+        }
+
+        .philosophy-box {
+            margin-top: 25px; padding-top: 20px; border-top: 1px solid var(--border);
+        }
+
+        footer { text-align: center; padding: 60px 0; color: var(--text-muted); font-size: 0.8rem; }
+
+        @media (max-width: 768px) {
+            .showcase-section { flex-direction: column; text-align: center; padding: 20px; }
+            .showcase-img { width: 100%; }
+            h1 { font-size: 2.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="ticker">
+        <div class="ticker-content">
+            DATA ANALYSIS // CLOUD COMPUTING // AI & MACHINE LEARNING // JAVA DEVELOPMENT // SQL // BIGQUERY // AZURE // GCP // VERTEX AI // API INTEGRATION // FULL-STACK // KAIZEN // CONTINUOUS GROWTH
+        </div>
+    </div>
+
+    <nav>
+        <a href="#home">HOME</a>
+        <a href="#about">JOURNEY</a>
+        <a href="#projects">PROJECTS</a>
+        <a href="#experience">EXPERIENCE</a>
+        <a href="resume.pdf" target="_blank" style="color: var(--electric-blue);">RESUME</a>
+    </nav>
+
+    <div class="container">
+        
+        <header id="home">
+            <img src="profile.jpg" alt="Olona Xhakana" class="hero-img">
+            <h1>OLONA XHAKANA</h1>
+            <p style="color: var(--electric-blue); font-weight: 800; letter-spacing: 2px;">TECH LEAD & DATA ARCHITECT</p>
+            <div style="margin-top: 30px;">
+                <a href="https://github.com/Olona-Xhakana" target="_blank" class="btn btn-outline">GitHub</a>
+                <a href="https://www.linkedin.com/in/olona-xhakana-548bb6217" target="_blank" class="btn btn-outline">LinkedIn</a>
+                <a href="mailto:olonaxhakana@gmail.com" class="btn btn-primary">Let's Build Together</a>
+            </div>
+        </header>
+
+        <section id="about">
+            <div class="showcase-section">
+                <img src="full-shot.jpg" alt="Professional Showcase" class="showcase-img">
+                <div>
+                    <h2 style="font-family: 'Space Grotesk';">The IT Multi-Hyphenate</h2>
+                    <p>I don't just analyze data, I build the systems that power it. I am a <strong>Data Engineer</strong> who bridges the gap between scalable cloud infrastructure and software development. By combining a foundation in <strong>SQL, Python,</strong> and <strong>Java</strong> with specialized expertise in <strong>GCP</strong> and <strong>Azure</strong>, I automate the logic and pipelines that drive business intelligence.</p>
+                    <p style="color: var(--text-muted);">From my base in Johannesburg, I partner with international tech operations to deliver impactful data engineering solutions and leadership that moves the needle.</p>
+                
+                     <div class="philosophy-box">
+                        <small style="text-transform: uppercase; letter-spacing: 2px; color: var(--electric-blue); font-weight: 800;">Philosophy: The Law of Kaizen</small>
+                        <p style="margin-top: 10px; font-size: 0.95rem; color: var(--text-white);">
+                            I am a firm believer in <strong>continuous growth</strong>. Whether I am optimizing a data pipeline or immersed in a book that challenges my perspective, I apply the principle of Kaizen: <em>constant, incremental improvement in every system I touch.</em>
+                        </p>
+                     </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2 style="font-family: 'Space Grotesk';">Featured Work</h2>
+            <div class="project-grid">
+                <div class="project-card" style="border-color: var(--accent-blue);">
+                    <span class="live-badge">LIVE DEMO</span>
+                    <span class="tag">Looker & BigQuery</span>
+                    <h3 style="margin: 15px 0 10px 0; color: var(--electric-blue);">Customer Churn Analytics</h3>
+                    <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 20px;">
+                        An end-to-end BI solution identifying churn patterns. Engineered in BigQuery to explore factors contributing to customer retention.
+                    </p>
+                    <a href="#" target="_blank" class="btn btn-primary" style="font-size: 0.7rem; padding: 8px 15px;">Launch Dashboard →</a>
+                </div>
+
+                <div class="project-card">
+                    <span class="tag">Data Engineering</span>
+                    <h3 style="margin: 15px 0 10px 0;">ELT-Project-covid19</h3>
+                    <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 20px;">
+                        A robust ELT pipeline built to demonstrate scalable data ingestion, transformation, and warehouse optimization.
+                    </p>
+                    <a href="https://github.com/Olona-Xhakana/ELT-Project-covid19" target="_blank" style="color: var(--electric-blue); font-size: 0.8rem; text-decoration: none; font-weight: 700;">COVID-19 Data Pipeline</a>
+                </div>
+
+                <div class="project-card">
+                    <span class="tag">AI & Graph Logic</span>
+                    <h3 style="margin: 15px 0 10px 0;">NLP Knowledge Graph</h3>
+                    <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 20px;">
+                        Mapping semantic relationships within datasets. A project focused on bridging scientific inquiry with advanced AI context modeling.
+                    </p>
+                    <a href="https://github.com/Olona-Xhakana/NLP-Knowledge-Graph" target="_blank" style="color: var(--electric-blue); font-size: 0.8rem; text-decoration: none; font-weight: 700;">NLP Knowledge Graph</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience">
+            <h2>Experience Log</h2>
+
+            <div class="experience-card">
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <h3 style="color: var(--electric-blue); margin: 0;">Data Analyst & Team Lead</h3>
+                    <span style="color: var(--text-muted); font-size: 0.8rem;">2024 - PRESENT</span>
+                </div>
+                <p><strong>International Tech Operations</strong></p>
+                <ul style="color: var(--text-muted); font-size: 0.9rem;">
+                    <li>Leading cloud-based data workflows on <strong>GCP</strong> and BigQuery optimization.</li>
+                    <li>Acting as a project lead and mentoring new candidates in technical tools.</li>
+                    <li>Developing secure app logic and authentication APIs.</li>
+                </ul>
+            </div>
+
+            <div class="experience-card">
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <h3 style="color: var(--electric-blue); margin: 0;">Software Dev & Data Trainee</h3>
+                    <span style="color: var(--text-muted); font-size: 0.8rem;"> 2023 - 2024</span>
+                </div>
+                <p><strong>Afrika Tikkun Services</strong></p>
+                <p style="color: var(--text-white); font-style: italic; opacity: 0.9;">My journey began here turning a background in <strong>scientific logic</strong> into a career in code. Over 12 months, I built the <strong>technical DNA</strong> that powers every data pipeline I engineer today.</p>
+                <div style="margin-top: 15px; display: flex; flex-wrap: wrap; gap: 8px;">
+                    <span class="tag">Java SE 8</span>
+                    <span class="tag">Cloud Computing (Azure)</span>
+                    <span class="tag">SQL & Data Insights</span>
+                    <span class="tag">Power BI</span>
+                </div>
+            </div>
+
+            <div class="experience-card">
+                <h3>Academic Foundation</h3>
+                <p><strong>BSc Degree</strong> | Wits University</p>
+                <p style="color: var(--text-white); font-style: italic; opacity: 0.9;">I traded the lab coat for a code editor, but I kept the scientist’s curiosity. My approach to data is driven by a need to look past the surface and find the meaningful patterns underneath.</p>
+                <p style="font-size: 0.85rem; color: var(--text-muted);">Majors: Human Biology, Statistics, and Environmental Sciences.</p>
+            </div>
+        </section>
+
+        <footer>
+            <p>OLONA XHAKANA // DATA ENGINEER // JOHANNESBURG</p>
+            <p style="margin-top: 10px; font-size: 0.7rem; letter-spacing: 3px; color: var(--electric-blue);">STATUS: CONTINUOUS_GROWTH_ACTIVE</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
